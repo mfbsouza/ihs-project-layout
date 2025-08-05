@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
-#include "libsndfile-1.2.2-win64\include\sndfile.h"
+#include <sndfile.h>
 #include "kiss_fft.h"
 
 
