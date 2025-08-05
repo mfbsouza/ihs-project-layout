@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <math.h>
 #include "libsndfile-1.2.2-win64\include\sndfile.h"
-#include "kissfft\kiss_fft.h"
+#include "kiss_fft.h"
 
 
 #define SAMPLE_RATE 44100
